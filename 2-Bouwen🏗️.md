@@ -18,7 +18,6 @@ javascript
 const icons = document.querySelectorAll(`.icon`);
 icons.forEach(element => {
     let icon = element.querySelector(`p`).innerHTML;
-    console.log(icon)
     element.addEventListener(`click`, () =>{
         text.value += icon;
     })
