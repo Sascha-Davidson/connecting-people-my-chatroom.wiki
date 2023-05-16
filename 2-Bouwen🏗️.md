@@ -4,7 +4,7 @@ In deze website heb ik allemaal leuke javascript functies toegevoegd.
 - emoji's toevoegen aan mijn text balk
 
 ## plaats icons in input
-Mijn broertje [Calvin](https://github.com/Calvin-Davidson) heeft mij geholpen om deze functie mooier te schrijven. Ik had eerst een methode dat ik ze kon laten inladen. Dit werkte, maar het zouden veel regels worden en veel D.R.Y. (Dont Repeat Yourself). Toen heeft mijn broertje me for each laten gebruiken, deze heb ik al een keer eerder gebruikt maar dan in een `ejs` besten. Zo ziet mijn volgende functie er uit:
+Mijn broertje [Calvin](https://github.com/Calvin-Davidson) heeft mij geholpen om deze functie mooier te schrijven. Ik had eerst een methode dat ik ze kon laten inladen. Dit werkte, maar het zouden veel regels worden en veel D.R.Y. (Dont Repeat Yourself). Toen heeft mijn broertje me `for each` laten gebruiken, deze heb ik al een keer eerder gebruikt maar dan in een `ejs` besten. Zo ziet mijn volgende functie er uit:
 
 ```js
 html
