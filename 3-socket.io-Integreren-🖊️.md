@@ -1,1 +1,1 @@
-e
+Ik heb problemen gehad met socket.io te gebruiken. 
