@@ -7,3 +7,5 @@ Ik heb niet echt een ontwerp gemaakt voor deze website, maar ik weet el hoe ik d
 
 ## Ontwerp 2
 De website moet lijken op de huisstijl van vervoerregio Amsterdam. IK heb een paar dingen in mijn ontwerp anders gedaan om het mooi te laten werken. Dit moest ik doen omdat ik van 4 kleuren naar 3 kleuren ben gegaan, hierdoor moeten sommige onderdelen van mijn website een `border` of `outline` krijgen. Verder heb ik alleen een `border-radius` hoeven aanpassen zodat het in de stijl van vervoerregio valt en de design is klaar
+
+<img width="100%" alt="foto van mijn website, ontwerp 2" src="https://github.com/Sascha-davidson/connecting-people-my-chatroom/assets/112861160/541ed6dd-1a97-4ace-96ff-aa9d3e1987b2">
