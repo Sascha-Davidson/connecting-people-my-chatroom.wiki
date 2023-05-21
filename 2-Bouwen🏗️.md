@@ -53,3 +53,70 @@ if (window.mobileAndTabletCheck ()) {
 ```
 
 Ik weet niet wat de `(function(a){if(/(.....` doet, maar mijn broertje zij dat ik het er in moest laten staan.
+
+## socket.io
+Ik heb mijn website geladen met socket.io. Dit heb ik gedaan door de presentatie van Justus terug te kijken hoe ik dit doe. Ik heb wat kleine opstart problemen met node maar dat is mij gelukt op te losen. ik wilde naar de voorbeeld van justus bekijken, maar deze kon ik niet vinden. zo ik heb alles over zitten schrijven van zijn video, blijkbaar heeft hij een eigen repo die gelinkt staat in de readme (staat onder [live code example](https://github.com/ju5tu5/barebonechat)(dit vind ik niet praktisch, omdat ik als eerst in de fork list kijk). Ik heb de video opnieuw bekeken zo ik begrijp ongeveer wat er gebeurt. Het werkt, verder is alleen de styling belangrijk (ik doe niets bijzonders met het stijlen).
+
+### server
+```js
+//de dingen die je moet importeren
+import * as path from "path";
+import { Server } from "socket.io";
+import { createServer } from "http";
+import express from "express";
+
+//dit is een vertakking om express als http server te laten werken
+const app = express();
+const http = createServer(app);
+const ioServer = new Server(http);
+
+//link naar mijn public map
+app.use(express.static(path.resolve("public")));
+
+//socket.io code
+//wanneer iemand connect met de server/webpage
+ioServer.on(`connection`, (client) => {
+  //laat de message zien
+  client.on(`message`, (message) => {
+    //laat jou een message toevoegen/schrijven
+    ioServer.emit(`message`, message);
+  });
+//wanneer iemand disconnect hoef het niet te doen
+  client.on(`disconnect`, () => {
+  });
+});
+```
+### local javascript
+```js
+//connect local javascript met server
+let ioServer = io()
+//zoekt de ul die in mijn section zit
+let messages = document.querySelector(`section ul`)
+//dit in mijn text input on een zin te schrijven
+let input = document.querySelector(`input`)
+
+//laat je iets posten als je de formulier submit
+document.querySelector(`form`).addEventListener(`submit`, (event) =>{
+    event.preventDefault()
+    
+    //laat de input de value wezen dat je zelf schrijft
+    if (input.value){
+        ioServer.emit(`message`, input.value)
+        input.value = ``
+    }
+})
+
+//maak een functie aan
+ioServer.on(`message`, (message) =>{
+    addMessage(message)
+})
+
+//voegd de message toe aan message
+function addMessage(message){
+    //maak een li aan waar de massage in word geplaatst
+    messages.appendChild(Object.assign(document.createElement(`li`), { textContent: message }))
+    //zorgt er voor dat de message automatisch naar boven scrollen
+    messages.scrolltop = messages.scrollHeight
+    messages.scrollTo(0, messages.scrollHeight);
+}
+```
