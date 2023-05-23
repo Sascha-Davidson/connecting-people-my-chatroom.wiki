@@ -1,7 +1,7 @@
 # connecting people with my first chatroom
 [Ontwerpen 🎨](https://github.com/Sascha-davidson/connecting-people-my-chatroom/wiki/1-Ontwerpen-%F0%9F%8E%A8) - 
-[Bouwen 🏗️](https://github.com/Sascha-davidson/connecting-people-my-chatroom/wiki/2-Bouwen%F0%9F%8F%97%EF%B8%8F)- 
-[socket.io Integreren 🖊️](https://github.com/Sascha-davidson/connecting-people-my-chatroom/wiki/3-socket.io-Integreren-%F0%9F%96%8A%EF%B8%8F)
+[Bouwen 🏗️](https://github.com/Sascha-davidson/connecting-people-my-chatroom/wiki/2-Bouwen%F0%9F%8F%97%EF%B8%8F) - 
+[Integreren](https://github.com/Sascha-davidson/connecting-people-my-chatroom/wiki/3-Integreren-%F0%9F%96%8A%EF%B8%8F) - 
 
 ontwerp 1: https://connecting-people-my-chatroom-production.up.railway.app/ <br>
 ontwerp 2: https://connecting-people-my-chatroom-production.up.railway.app/vervoerregio-amsterdam.html
